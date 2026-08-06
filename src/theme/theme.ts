@@ -1,0 +1,26 @@
+export const theme = {
+  colors: {
+    background: '#050b18',
+    backgroundAlt: '#0b1323',
+    card: '#121b2b',
+    cardSoft: '#182233',
+    line: 'rgba(255,255,255,0.08)',
+    text: '#f4f6fb',
+    textMuted: '#96a3b8',
+    blue: '#3f98ff',
+    blueSoft: '#69b8ff',
+    gold: '#d8a826',
+    green: '#18c67f',
+    red: '#ff5f6d',
+    purple: '#7f59ff',
+    overlay: 'rgba(3,8,18,0.82)',
+  },
+  radius: {
+    xl: 28,
+    lg: 22,
+    md: 18,
+    sm: 14,
+    xs: 10,
+  },
+  statusBar: 'light-content' as const,
+};
