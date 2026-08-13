@@ -36,6 +36,8 @@ export function OnboardingScreen({navigation}: Props) {
       horizontal
       pagingEnabled
       showsHorizontalScrollIndicator={false}
+      style={styles.list}
+      contentContainerStyle={styles.listContent}
       keyExtractor={item => item.id}
       onMomentumScrollEnd={event => {
         const nextIndex = Math.round(event.nativeEvent.contentOffset.x / screen.width);
@@ -45,7 +47,7 @@ export function OnboardingScreen({navigation}: Props) {
         <ImageBackground source={item.image} style={styles.slide} imageStyle={styles.image}>
           <View style={styles.overlay}>
             <View style={styles.header}>
-              <Text style={styles.brand}>POLYMARKET</Text>
+              <View />
               <Pressable style={styles.skip} onPress={handleSkip}>
                 <Text style={styles.skipText}>Skip</Text>
               </Pressable>
@@ -86,12 +88,21 @@ export function OnboardingScreen({navigation}: Props) {
 }
 
 const styles = StyleSheet.create({
+  list: {
+    flex: 1,
+    backgroundColor: '#020a18',
+  },
+  listContent: {
+    flexGrow: 1,
+  },
   slide: {
     width: screen.width,
     height: screen.height,
+    backgroundColor: '#020a18',
   },
   image: {
     resizeMode: 'cover',
+    backgroundColor: '#020a18',
   },
   overlay: {
     flex: 1,
@@ -105,12 +116,6 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-  },
-  brand: {
-    color: '#f5f7fa',
-    fontSize: moderateScale(18),
-    fontWeight: '700',
-    letterSpacing: 1,
   },
   skip: {
     paddingHorizontal: scale(14),

@@ -1,6 +1,6 @@
 import React from 'react';
 import {createBottomTabNavigator} from '@react-navigation/bottom-tabs';
-import {Text, View} from 'react-native';
+import {View} from 'react-native';
 import {HomeScreen} from '../screens/home/HomeScreen';
 import {RequestsScreen} from '../screens/requests/RequestsScreen';
 import {EventsScreen} from '../screens/events/EventsScreen';
@@ -29,25 +29,31 @@ export function TabNavigation() {
         headerShown: false,
         tabBarStyle: {
           backgroundColor: '#070e1b',
-          borderTopColor: 'rgba(255,255,255,0.06)',
-          height: 82,
-          paddingTop: 8,
+          borderWidth: 1,
+          borderColor: 'rgba(63,152,255,0.32)',
+          height: 72,
+          paddingTop: 10,
+          paddingBottom: 10,
+          position: 'absolute',
+          left: 16,
+          right: 16,
+          bottom: 20,
+          borderRadius: 26,
+          elevation: 0,
+          shadowColor: '#000',
+          shadowOpacity: 0.22,
+          shadowRadius: 18,
+          shadowOffset: {width: 0, height: 10},
         },
-        tabBarLabel: ({focused}) => (
-          <Text
-            style={{
-              color: focused ? theme.colors.blue : '#6f798c',
-              fontSize: moderateScale(10),
-              marginBottom: verticalScale(6),
-            }}>
-            {route.name}
-          </Text>
-        ),
+        tabBarShowLabel: false,
         tabBarIcon: ({focused}) => (
-          <View style={{marginTop: 6}}>
+          <View style={{marginTop: 2}}>
             <TabIcon name={route.name} active={focused} />
           </View>
         ),
+        tabBarItemStyle: {
+          paddingVertical: 4,
+        },
       })}>
       <Tab.Screen name="Home" component={HomeScreen} />
       <Tab.Screen name="Requests" component={RequestsScreen} />

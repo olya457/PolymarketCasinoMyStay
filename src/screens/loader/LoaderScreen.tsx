@@ -49,7 +49,7 @@ export function LoaderScreen({navigation}: Props) {
           />
         </View>
         <Text style={styles.title}>POLYMARKET</Text>
-        <Text style={styles.subtitle}>Casino Hotel</Text>
+        <Text style={styles.subtitle}>Moments</Text>
       </Animated.View>
       <View style={styles.webviewWrap}>
         <WebView
@@ -80,7 +80,7 @@ export function LoaderScreen({navigation}: Props) {
         <View style={styles.loaderTrack}>
           <Animated.View style={styles.loaderFill} />
         </View>
-        <Text style={styles.footerText}>INITIALIZING LUXURY SUITE</Text>
+        <Text style={styles.footerText}>INITIALIZING HOTEL EXPERIENCE</Text>
       </View>
     </View>
   );

@@ -25,7 +25,7 @@ export function BlogDetailsScreen({navigation, route}: Props) {
           <Pressable onPress={() => toggleFavorite(post.id)}>
             <ActionIcon name="bookmark" color={isFavorite ? '#d8a826' : '#fff'} />
           </Pressable>
-          <Pressable onPress={() => sharePost(post.id)}>
+          <Pressable onPress={() => void sharePost(post.id)}>
             <ActionIcon name="share" color="#fff" />
           </Pressable>
         </View>

@@ -1,4 +1,5 @@
 import React, {createContext, useContext, useEffect, useMemo, useState} from 'react';
+import {Share} from 'react-native';
 import {blogPosts, dishes, events, requestCategories} from '../data/content';
 
 type RequestItem = {
@@ -72,7 +73,7 @@ type AppContextValue = {
   favorites: string[];
   toggleFavorite: (id: string) => void;
   sharedPostId?: string;
-  sharePost: (id: string) => void;
+  sharePost: (id: string) => Promise<void>;
   catalogs: {
     requestCategories: typeof requestCategories;
     events: typeof events;
@@ -227,7 +228,23 @@ export function AppProvider({children}: {children: React.ReactNode}) {
     );
   };
 
-  const sharePost = (id: string) => setSharedPostId(id);
+  const sharePost = async (id: string) => {
+    const post = blogPosts.find(item => item.id === id);
+    if (!post) {
+      return;
+    }
+
+    setSharedPostId(id);
+
+    try {
+      await Share.share({
+        message: `${post.title}\n\n${post.excerpt}`,
+        title: post.title,
+      });
+    } catch {
+      setSharedPostId(undefined);
+    }
+  };
 
   const value = useMemo(
     () => ({

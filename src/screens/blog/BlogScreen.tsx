@@ -64,7 +64,7 @@ export function BlogScreen() {
                     <Pressable
                       onPress={event => {
                         event.stopPropagation();
-                        sharePost(post.id);
+                        void sharePost(post.id);
                       }}
                       style={styles.iconButton}>
                       <ActionIcon name="share" color="#ffffff" />

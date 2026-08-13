@@ -34,7 +34,7 @@ export function HomeScreen() {
             <Text style={styles.weatherCity}>Las Vegas</Text>
           </View>
           <Text style={styles.welcome}>Welcome to,</Text>
-          <Text style={styles.hotel}>Polymarket Casino Hotel</Text>
+          <Text style={styles.hotel}>Polymarket Moments</Text>
           <View style={styles.badgesRow}>
             <View style={styles.badge}><Text style={styles.badgeText}>Room {roomNumber} · Grand Suite</Text></View>
             <View style={[styles.badge, styles.badgeGold]}><Text style={styles.badgeText}>Platinum Member</Text></View>
@@ -134,7 +134,7 @@ export function HomeScreen() {
         <View style={styles.highlightRow}>
           {[
             [assets.highlightPool, 'Infinity Pool', 'Open 7 AM - 11 PM'],
-            [assets.highlightCasino, 'Grand Casino', 'Open 24 hours'],
+            [assets.highlightCasino, 'Grand Lounge', 'Open 24 hours'],
             [assets.highlightSpa, 'Luxury Spa', 'Book now'],
           ].map(item => (
             <ImageBackground key={item[1] as string} source={item[0]} style={styles.highlightCard} imageStyle={styles.highlightImage}>

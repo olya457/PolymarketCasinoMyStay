@@ -1,4 +1,4 @@
-import React from 'react';
+import React, {useMemo, useState} from 'react';
 import {ImageBackground, Pressable, StyleSheet, Text, View} from 'react-native';
 import {Screen} from '../../components/Screen';
 import {FadeInView} from '../../components/FadeInView';
@@ -12,7 +12,42 @@ import {RootStackParamList} from '../../navigation/MainNavigation';
 export function EventsScreen() {
   const {catalogs} = useApp();
   const navigation = useNavigation<NativeStackNavigationProp<RootStackParamList>>();
-  const featured = catalogs.events[4];
+  const [activeFilter, setActiveFilter] = useState('All');
+  const filters = ['All', 'Tonight', 'This Week', 'Dining', 'Entertainment'];
+
+  const filteredEvents = useMemo(() => {
+    const today = new Date('2026-08-13');
+    const weekAhead = new Date('2026-08-20');
+
+    return catalogs.events.filter(item => {
+      if (activeFilter === 'All') {
+        return true;
+      }
+
+      if (activeFilter === 'Tonight') {
+        return item.dateLabel === 'Tonight';
+      }
+
+      if (activeFilter === 'This Week') {
+        const eventDate = new Date(item.dateISO);
+        return eventDate >= today && eventDate <= weekAhead;
+      }
+
+      if (activeFilter === 'Dining') {
+        return item.tag === 'Dining' || item.tag === 'Tasting';
+      }
+
+      if (activeFilter === 'Entertainment') {
+        return ['Music', 'Entertainment', 'Featured', 'Celebration'].includes(
+          item.tag,
+        );
+      }
+
+      return true;
+    });
+  }, [activeFilter, catalogs.events]);
+
+  const featured = filteredEvents[0] || catalogs.events[4];
 
   return (
     <Screen>
@@ -32,15 +67,27 @@ export function EventsScreen() {
       </FadeInView>
       <FadeInView delay={160}>
         <View style={styles.filters}>
-          {['All', 'Tonight', 'This Week', 'Dining', 'Entertainment'].map((item, index) => (
-            <View key={item} style={[styles.filterChip, index === 0 && styles.filterActive]}>
-              <Text style={[styles.filterText, index === 0 && styles.filterTextActive]}>{item}</Text>
-            </View>
+          {filters.map(item => (
+            <Pressable
+              key={item}
+              style={[
+                styles.filterChip,
+                activeFilter === item && styles.filterActive,
+              ]}
+              onPress={() => setActiveFilter(item)}>
+              <Text
+                style={[
+                  styles.filterText,
+                  activeFilter === item && styles.filterTextActive,
+                ]}>
+                {item}
+              </Text>
+            </Pressable>
           ))}
         </View>
       </FadeInView>
       <FadeInView delay={200}>
-        {catalogs.events.map(item => (
+        {filteredEvents.map(item => (
           <Pressable key={item.id} style={styles.card} onPress={() => navigation.navigate('EventDetails', {eventId: item.id})}>
             <ImageBackground source={item.image} style={styles.cardImage} imageStyle={styles.cardImageStyle}>
               <View style={styles.cardTag}><Text style={styles.cardTagText}>{item.tag}</Text></View>
