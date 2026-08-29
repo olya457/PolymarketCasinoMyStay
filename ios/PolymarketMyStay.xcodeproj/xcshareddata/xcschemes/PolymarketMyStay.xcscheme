@@ -15,9 +15,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-               BuildableName = "PolymarketCasinoMyStay.app"
-               BlueprintName = "PolymarketCasinoMyStay"
-               ReferencedContainer = "container:PolymarketCasinoMyStay.xcodeproj">
+               BuildableName = "PolymarketMyStay.app"
+               BlueprintName = "PolymarketMyStay"
+               ReferencedContainer = "container:PolymarketMyStay.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -33,9 +33,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "00E356ED1AD99517003FC87E"
-               BuildableName = "PolymarketCasinoMyStayTests.xctest"
-               BlueprintName = "PolymarketCasinoMyStayTests"
-               ReferencedContainer = "container:PolymarketCasinoMyStay.xcodeproj">
+               BuildableName = "PolymarketMyStayTests.xctest"
+               BlueprintName = "PolymarketMyStayTests"
+               ReferencedContainer = "container:PolymarketMyStay.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
@@ -55,9 +55,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-            BuildableName = "PolymarketCasinoMyStay.app"
-            BlueprintName = "PolymarketCasinoMyStay"
-            ReferencedContainer = "container:PolymarketCasinoMyStay.xcodeproj">
+            BuildableName = "PolymarketMyStay.app"
+            BlueprintName = "PolymarketMyStay"
+            ReferencedContainer = "container:PolymarketMyStay.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -72,9 +72,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-            BuildableName = "PolymarketCasinoMyStay.app"
-            BlueprintName = "PolymarketCasinoMyStay"
-            ReferencedContainer = "container:PolymarketCasinoMyStay.xcodeproj">
+            BuildableName = "PolymarketMyStay.app"
+            BlueprintName = "PolymarketMyStay"
+            ReferencedContainer = "container:PolymarketMyStay.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

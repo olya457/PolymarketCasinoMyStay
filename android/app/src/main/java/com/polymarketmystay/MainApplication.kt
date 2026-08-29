@@ -1,4 +1,4 @@
-package com.polymarketcasinomystay
+package com.polymarketmystay
 
 import android.app.Application
 import com.facebook.react.PackageList

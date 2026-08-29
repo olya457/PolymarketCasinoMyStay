@@ -1,4 +1,4 @@
-import React from 'react';
+import React, {useMemo, useState} from 'react';
 import {ImageBackground, Pressable, StyleSheet, Text, View} from 'react-native';
 import {Screen} from '../../components/Screen';
 import {useApp} from '../../contexts/AppContext';
@@ -13,7 +13,18 @@ import {moderateScale, scale, verticalScale} from '../../utils/layout';
 export function BlogScreen() {
   const navigation = useNavigation<NativeStackNavigationProp<RootStackParamList>>();
   const {catalogs, favorites, toggleFavorite, sharePost} = useApp();
+  const filters = ['All', 'Hotel News', 'Local Attractions', 'Dining', 'Wellness'];
+  const [activeFilter, setActiveFilter] = useState<(typeof filters)[number]>('All');
   const featured = catalogs.blogPosts[0];
+  const filteredPosts = useMemo(() => {
+    const posts = catalogs.blogPosts.slice(1);
+
+    if (activeFilter === 'All') {
+      return posts;
+    }
+
+    return posts.filter(post => post.category === activeFilter);
+  }, [activeFilter, catalogs.blogPosts]);
 
   return (
     <Screen>
@@ -37,15 +48,18 @@ export function BlogScreen() {
       </FadeInView>
       <FadeInView delay={160}>
         <View style={styles.filters}>
-          {['All', 'Hotel News', 'Local Attractions', 'Dining', 'Wellness'].map((item, index) => (
-            <View key={item} style={[styles.filterChip, index === 0 && styles.filterActive]}>
-              <Text style={[styles.filterText, index === 0 && styles.filterTextActive]}>{item}</Text>
-            </View>
+          {filters.map(item => (
+            <Pressable
+              key={item}
+              onPress={() => setActiveFilter(item)}
+              style={[styles.filterChip, activeFilter === item && styles.filterActive]}>
+              <Text style={[styles.filterText, activeFilter === item && styles.filterTextActive]}>{item}</Text>
+            </Pressable>
           ))}
         </View>
       </FadeInView>
       <FadeInView delay={200}>
-        {catalogs.blogPosts.slice(1).map(post => {
+        {filteredPosts.map(post => {
           const active = favorites.includes(post.id);
           return (
             <Pressable key={post.id} style={styles.postCard} onPress={() => navigation.navigate('BlogDetails', {postId: post.id})}>

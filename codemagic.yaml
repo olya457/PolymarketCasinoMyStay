@@ -4,7 +4,7 @@ workflows:
     max_build_duration: 120
     instance_type: mac_mini_m2
     integrations:
-      app_store_connect: Polymarket Casino My Stay
+      app_store_connect: Polymarket My Stay
     environment:
       ios_signing:
         distribution_type: app_store
@@ -12,8 +12,8 @@ workflows:
       vars:
         APP_STORE_APPLE_ID: 6801013684
         BUNDLE_ID: 'com.martinpeterkosir.polymarketmoments'
-        XCODE_WORKSPACE: 'PolymarketCasinoMyStay.xcworkspace'
-        XCODE_SCHEME: 'PolymarketCasinoMyStay'
+        XCODE_WORKSPACE: 'PolymarketMyStay.xcworkspace'
+        XCODE_SCHEME: 'PolymarketMyStay'
     scripts:
       - name: Install node modules
         script: |

@@ -1,6 +1,6 @@
 import React from 'react';
 import {createBottomTabNavigator} from '@react-navigation/bottom-tabs';
-import {View} from 'react-native';
+import {Platform, View} from 'react-native';
 import {HomeScreen} from '../screens/home/HomeScreen';
 import {RequestsScreen} from '../screens/requests/RequestsScreen';
 import {EventsScreen} from '../screens/events/EventsScreen';
@@ -37,7 +37,7 @@ export function TabNavigation() {
           position: 'absolute',
           left: 16,
           right: 16,
-          bottom: 20,
+          bottom: Platform.OS === 'android' ? 40 : 20,
           borderRadius: 26,
           elevation: 0,
           shadowColor: '#000',
