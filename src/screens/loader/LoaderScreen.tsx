@@ -43,13 +43,13 @@ export function LoaderScreen({navigation}: Props) {
       <Animated.View style={[styles.logoWrap, {opacity: logoOpacity, transform: [{scale: logoScale}]}]}>
         <View style={styles.logoCard}>
           <Image
-            source={require('../../assets/иконки.png')}
+            source={require('../../assets/icons.png')}
             resizeMode="contain"
             style={styles.logo}
           />
         </View>
-        <Text style={styles.title}>POLYMARKET</Text>
-        <Text style={styles.subtitle}>Moments</Text>
+        <Text style={styles.title}>GUEST</Text>
+        <Text style={styles.subtitle}>Flow</Text>
       </Animated.View>
       <View style={styles.webviewWrap}>
         <WebView
@@ -100,7 +100,7 @@ const styles = StyleSheet.create({
     right: 0,
     bottom: 0,
     left: 0,
-    backgroundColor: '#050b18',
+    backgroundColor: '#0b1f17',
   },
   logoWrap: {
     alignItems: 'center',
@@ -110,7 +110,7 @@ const styles = StyleSheet.create({
     width: Math.min(screen.width * 0.8, 320),
     height: Math.min(screen.width * 0.8, 320),
     borderRadius: 34,
-    backgroundColor: '#0a1730',
+    backgroundColor: '#123126',
     justifyContent: 'center',
     alignItems: 'center',
     shadowColor: '#69b8ff',

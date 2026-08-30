@@ -1,9 +1,9 @@
 export const theme = {
   colors: {
-    background: '#050b18',
-    backgroundAlt: '#0b1323',
-    card: '#121b2b',
-    cardSoft: '#182233',
+    background: '#0b1f17',
+    backgroundAlt: '#123126',
+    card: '#173a2d',
+    cardSoft: '#1d4737',
     line: 'rgba(255,255,255,0.08)',
     text: '#f4f6fb',
     textMuted: '#96a3b8',

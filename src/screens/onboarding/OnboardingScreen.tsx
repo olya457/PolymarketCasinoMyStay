@@ -90,7 +90,7 @@ export function OnboardingScreen({navigation}: Props) {
 const styles = StyleSheet.create({
   list: {
     flex: 1,
-    backgroundColor: '#020a18',
+    backgroundColor: '#0b1f17',
   },
   listContent: {
     flexGrow: 1,
@@ -98,11 +98,11 @@ const styles = StyleSheet.create({
   slide: {
     width: screen.width,
     height: screen.height,
-    backgroundColor: '#020a18',
+    backgroundColor: '#0b1f17',
   },
   image: {
     resizeMode: 'cover',
-    backgroundColor: '#020a18',
+    backgroundColor: '#0b1f17',
   },
   overlay: {
     flex: 1,
@@ -110,7 +110,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: scale(20),
     paddingBottom: verticalScale(52),
     justifyContent: 'space-between',
-    backgroundColor: 'rgba(2,10,24,0.46)',
+    backgroundColor: 'rgba(11,31,23,0.5)',
   },
   header: {
     flexDirection: 'row',
@@ -135,7 +135,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: scale(14),
     paddingVertical: verticalScale(8),
     borderRadius: 999,
-    backgroundColor: 'rgba(16,28,48,0.76)',
+    backgroundColor: 'rgba(18,49,38,0.76)',
     borderWidth: 1,
   },
   tagText: {

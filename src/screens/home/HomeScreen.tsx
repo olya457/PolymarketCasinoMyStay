@@ -34,7 +34,7 @@ export function HomeScreen() {
             <Text style={styles.weatherCity}>Las Vegas</Text>
           </View>
           <Text style={styles.welcome}>Welcome to,</Text>
-          <Text style={styles.hotel}>Polymarket Moments</Text>
+          <Text style={styles.hotel}>Guest Flow</Text>
           <View style={styles.badgesRow}>
             <View style={styles.badge}><Text style={styles.badgeText}>Room {roomNumber} · Grand Suite</Text></View>
             <View style={[styles.badge, styles.badgeGold]}><Text style={styles.badgeText}>Platinum Member</Text></View>
