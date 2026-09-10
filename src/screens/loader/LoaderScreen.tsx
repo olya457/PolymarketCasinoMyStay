@@ -48,8 +48,7 @@ export function LoaderScreen({navigation}: Props) {
             style={styles.logo}
           />
         </View>
-        <Text style={styles.title}>POLYMARKET</Text>
-        <Text style={styles.subtitle}>Moments</Text>
+        <Text style={styles.title}>Stayzen</Text>
       </Animated.View>
       <View style={styles.webviewWrap}>
         <WebView
@@ -89,7 +88,7 @@ export function LoaderScreen({navigation}: Props) {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: theme.colors.background,
+    backgroundColor: '#050b18',
     justifyContent: 'center',
     alignItems: 'center',
     paddingHorizontal: scale(24),
@@ -127,13 +126,6 @@ const styles = StyleSheet.create({
     fontSize: moderateScale(28),
     fontWeight: '800',
     letterSpacing: 1.4,
-  },
-  subtitle: {
-    marginTop: verticalScale(8),
-    color: '#9f9cab',
-    fontSize: moderateScale(16),
-    fontStyle: 'italic',
-    letterSpacing: 3,
   },
   webviewWrap: {
     position: 'absolute',

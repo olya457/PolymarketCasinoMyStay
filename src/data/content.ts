@@ -50,7 +50,7 @@ export const onboardingSlides = [
   {
     id: 'welcome',
     label: 'WELCOME',
-    title: 'Poly market Moments',
+    title: 'Stayzen',
     description:
       'A sanctuary of luxury and world-class entertainment. Your extraordinary journey begins here.',
     image: assets.onboardingWelcome,
@@ -139,7 +139,7 @@ const articleBody =
   'Executive Chef Marco Bellucci has spent thirty years perfecting the art of the plate. Born in Naples and trained in Lyon, his culinary philosophy is a seamless marriage of classical French precision and the bold, sun-drenched ingredients of Southern Italy. "The secret," he tells us over espresso in his immaculate kitchen, "is always to let the ingredient speak." His A5 Wagyu Tenderloin served with black truffle jus and bone marrow has become the most requested dish in the hotel’s history. This season, Chef Marco introduces his new seven-course tasting menu: an intimate journey through flavors that change monthly with the seasons. Each course is paired with a wine selected by our resident sommelier, creating an evening that is as much performance as meal.';
 
 export const blogPosts: BlogPost[] = [
-  {id: 'blog1', title: 'Polymarket Moments Opens New Rooftop Sky Bar', excerpt: 'The city’s newest skyline destination blends live music, craft cocktails, and panoramic sunset views.', body: 'The hotel has unveiled its rooftop sky bar, a glamorous new venue with curated cocktails, lounge seating, and nightly entertainment. Guests can enjoy sunset sessions, private table service, and weekly themed events overlooking the city lights.', category: 'Hotel News', date: 'Aug 4, 2026', readTime: '4 min read', image: assets.blogFeatured},
+  {id: 'blog1', title: 'Stayzen Opens New Rooftop Sky Bar', excerpt: 'The city’s newest skyline destination blends live music, craft cocktails, and panoramic sunset views.', body: 'The hotel has unveiled its rooftop sky bar, a glamorous new venue with curated cocktails, lounge seating, and nightly entertainment. Guests can enjoy sunset sessions, private table service, and weekly themed events overlooking the city lights.', category: 'Hotel News', date: 'Aug 4, 2026', readTime: '4 min read', image: assets.blogFeatured},
   {id: 'blog2', title: "Inside Chef Marco's Michelin-Star Kitchen", excerpt: 'Executive Chef Marco Bellucci walks us through his philosophy on fine dining.', body: articleBody, category: 'Dining', date: 'Aug 2, 2026', readTime: '6 min read', image: assets.blogDining},
   {id: 'blog3', title: 'Wellness Rituals For A Better Stay', excerpt: 'How the spa, sleep menu, and in-room rituals support a restorative luxury experience.', body: 'From guided sunrise stretches to evening aromatherapy turn-down service, the resort’s wellness program is designed for deep restoration. Guests can build a personalized ritual with spa therapies, hydrotherapy circuits, and curated sleep amenities.', category: 'Wellness', date: 'Aug 1, 2026', readTime: '5 min read', image: assets.blogWellness},
   {id: 'blog4', title: 'Five Local Attractions Worth Discovering', excerpt: 'A concierge-curated route through signature shopping, dining, and cultural destinations nearby.', body: 'Beyond the resort, guests can explore boutique shopping, waterfront dining, architecture tours, and art venues just minutes away. The concierge team recommends early evening departures for the best atmosphere and private transfer convenience.', category: 'Local Attractions', date: 'Jul 30, 2026', readTime: '5 min read', image: assets.blogAttractions},
